@@ -1,6 +1,6 @@
 # Deployment info
 **Development server** Curator00/ http://curator00.webarchiv.cz:7778  
-**Production server** Wapublic2 / http://wayback.webarchiv.cz:8080
+**Production server** WApublic2 / http://wayback.webarchiv.cz:8080
 
 ## General server info
 **Maven:** /opt/maven/maven links to current maven  
